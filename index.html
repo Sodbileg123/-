@@ -1,39 +1,27 @@
-<!DOCTYPE html>
-<html lang="mn">
-<head>
-    <meta charset="UTF-8">
-    <title>Стресс бууруулах арга</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+<div class="breath-container">
+    <svg width="220" height="220" viewBox="0 0 220 220">
+        <defs>
+            <radialGradient id="breathGradient" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#89f7fe">
+                    <animate attributeName="stop-color"
+                        values="#89f7fe;#66a6ff;#c3cfe2;#fbc2eb;#89f7fe"
+                        dur="12s"
+                        repeatCount="indefinite"/>
+                </stop>
+                <stop offset="100%" stop-color="#66a6ff">
+                    <animate attributeName="stop-color"
+                        values="#66a6ff;#c3cfe2;#fbc2eb;#89f7fe;#66a6ff"
+                        dur="12s"
+                        repeatCount="indefinite"/>
+                </stop>
+            </radialGradient>
+        </defs>
 
-    <header>
-        <h1>🧘 Стресс бууруулах арга</h1>
-        <p>Тайван амьсгалж, сэтгэлээ амраая</p>
-    </header>
-
-    <section class="breathing">
-        <h2>🌬 Амьсгалын дасгал</h2>
-        <div class="circle" id="circle"></div>
-        <button onclick="startBreathing()">Дасгал эхлүүлэх</button>
-        <p id="instruction"></p>
-    </section>
-
-    <section class="tips">
-        <h2>💡 Тайвшруулах зөвлөмж</h2>
-        <ul>
-            <li>5 минут гүн амьсгал</li>
-            <li>Богино алхалт хийх</li>
-            <li>Дуртай хөгжим сонсох</li>
-            <li>Ус уух</li>
-        </ul>
-        <button onclick="relaxMessage()">Надад урам өг</button>
-    </section>
-
-    <footer>
-        <p>© 2026 Стрессгүй амьдрал</p>
-    </footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+        <circle cx="110" cy="110" r="50" fill="url(#breathGradient)">
+            <animate attributeName="r"
+                     values="50;80;50"
+                     dur="8s"
+                     repeatCount="indefinite"/>
+        </circle>
+    </svg>
+</div>
